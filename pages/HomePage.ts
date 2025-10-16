@@ -12,9 +12,9 @@ export class HomePage {
   readonly heartbutton: Locator; //nút tim
   constructor(page: Page) {
     this.page = page;
-    // this.nonImgAvatarButton = page.locator(
-    //   "button.text-sm.bg-main.rounded-full"
-    // );
+    this.nonImgAvatarButton = page.locator(
+      "button.text-sm.bg-main.rounded-full"
+    );
     this.nonImgAvatarButton = page.locator(
       'button:has(img[src*="6596121.png"])'
     );
